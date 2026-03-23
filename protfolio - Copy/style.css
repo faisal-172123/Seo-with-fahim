@@ -1,0 +1,388 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Full page black */
+body {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+
+  font-family: "Roboto", sans-serif;
+  background-color: #f5f7fa;
+  color: #0a192f;
+
+  line-height: 1.6;
+}
+/* *****************************************************nevbar*******************************************************  */
+/* সব element এর জন্য */
+*,
+*::before,
+*::after {
+  box-sizing: inherit;
+}
+
+/* container use করলে */
+.container {
+  width: 100%;
+  max-width: 1200px;
+  margin: auto;
+  padding: 0 20px;
+}
+
+/* smooth scroll */
+html {
+  scroll-behavior: smooth;
+}
+
+#navbar {
+  width: 100%;
+  background: #0a192f;
+  color: #fff;
+  padding: 10px 40px;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+/* left side */
+#navbar .info {
+  display: flex;
+  gap: 20px;
+}
+
+#navbar .info a {
+  color: #fff;
+  text-decoration: none;
+  font-size: 20px;
+
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  transition: 0.3s;
+}
+
+#navbar .info a:hover {
+  color: #00c853;
+}
+
+/* right side */
+#navbar .info-social {
+  display: flex;
+  gap: 15px;
+}
+
+#navbar .info-social a {
+  color: #fff;
+  font-size: 20px;
+  transition: 0.3s;
+}
+
+#navbar .info-social a:hover {
+  color: #00c853;
+}
+
+/* ========== Responsive ========== */
+
+/* Small phone */
+@media (max-width: 480px) {
+  #navbar {
+    padding: 10px 15px;
+    flex-direction: column;
+    gap: 10px;
+    text-align: center;
+  }
+
+  #navbar .info {
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  #navbar .info a {
+    font-size: 12px;
+  }
+
+  #navbar .info-social {
+    gap: 10px;
+  }
+}
+
+/* Big phone */
+@media (min-width: 481px) and (max-width: 767px) {
+  #navbar {
+    padding: 10px 20px;
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  #navbar .info {
+    flex-direction: column;
+    align-items: center;
+  }
+}
+
+/* Tablet */
+@media (min-width: 768px) and (max-width: 991px) {
+  #navbar {
+    padding: 10px 25px;
+  }
+
+  #navbar .info a {
+    font-size: 13px;
+  }
+}
+
+/* Desktop */
+@media (min-width: 1200px) {
+  #navbar {
+    padding: 12px 60px;
+  }
+}
+/* *****************************************************tittle*******************************************************  */
+#tittle {
+  width: 100%;
+  background: #ffffff;
+  padding: 12px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+  position: relative;
+}
+
+/* logo */
+#tittle .logo img {
+  width: 100px;
+  height: 100px;
+  object-fit: cover;
+  border-radius: 50%;
+}
+
+/* menu */
+#tittle .manu-bar {
+  display: flex;
+  gap: 30px;
+}
+
+#tittle .manu-bar a {
+  text-decoration: none;
+  color: #0a192f;
+  font-size: 20px;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+#tittle .manu-bar a:hover {
+  color: #00c853;
+}
+
+/* toggle button */
+.menu-toggle {
+  display: none;
+  font-size: 28px;
+  cursor: pointer;
+  color: #0a192f;
+}
+
+/* ========== Mobile Menu ========== */
+@media (max-width: 768px) {
+  #tittle {
+    padding: 10px 15px;
+  }
+
+  #tittle .logo img {
+    width: 70px;
+    height: 70px;
+  }
+
+  .menu-toggle {
+    display: block;
+  }
+
+  #tittle .manu-bar {
+    position: absolute;
+    top: 80px;
+    right: 15px;
+
+    background: #ffffff;
+    flex-direction: column;
+    gap: 10px;
+
+    padding: 15px;
+    border-radius: 8px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+
+    display: none;
+  }
+
+  #tittle .manu-bar a {
+    font-size: 16px;
+  }
+
+  #tittle .manu-bar.active {
+    display: flex;
+  }
+}
+
+
+/* **********************************************footer************************************************ */
+#footer {
+  background: #0a192f;
+  color: #ffffff;
+  padding: 40px 20px 20px;
+}
+
+/* container */
+.footer-container {
+  max-width: 1200px;
+  margin: auto;
+
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 30px;
+}
+
+/* logo */
+.footer-logo {
+  text-align: center;
+}
+
+.footer-logo img {
+  width: 80px;
+  height: 80px;
+  border-radius: 15%;
+  margin-bottom: 10px;
+}
+
+.brand-name {
+  font-size: 16px;
+  margin-top: 5px;
+}
+
+/* text */
+.footer-box h3 {
+  margin-bottom: 15px;
+  font-size: 16px;
+}
+
+.footer-box p {
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+/* links */
+.footer-box a {
+  display: block;
+  color: #ffffff;
+  text-decoration: none;
+  margin-bottom: 8px;
+  font-size: 14px;
+  transition: 0.3s;
+}
+
+.footer-box a:hover {
+  color: #00c853;
+  transform: translateX(5px);
+}
+
+/* bottom */
+.footer-bottom {
+  text-align: center;
+  margin-top: 30px;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  padding-top: 15px;
+  font-size: 14px;
+}
+
+/* ========== Responsive ========== */
+
+/* Small phone */
+@media (max-width: 480px) {
+  #footer {
+    padding: 25px 12px 15px;
+  }
+
+  .footer-container {
+    grid-template-columns: 1fr;
+    gap: 18px;
+    text-align: center;
+  }
+
+  .footer-logo img {
+    width: 55px;
+    height: 55px;
+  }
+
+  .brand-name {
+    font-size: 14px;
+  }
+
+  .footer-box h3 {
+    font-size: 14px;
+    margin-bottom: 8px;
+  }
+
+  .footer-box a {
+    font-size: 13px;
+    margin-bottom: 6px;
+  }
+
+  .footer-box p {
+    font-size: 13px;
+  }
+
+  .footer-box a:hover {
+    transform: none;
+  }
+
+  .footer-bottom {
+    font-size: 12px;
+    margin-top: 20px;
+  }
+}
+
+/* Big phone */
+@media (min-width: 481px) and (max-width: 767px) {
+  .footer-container {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+
+  .footer-logo img {
+    width: 60px;
+    height: 60px;
+  }
+}
+
+/* Tablet */
+@media (min-width: 768px) and (max-width: 991px) {
+  .footer-container {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+  }
+
+  .footer-logo img {
+    width: 65px;
+    height: 65px;
+  }
+}
+
+/* Big tablet */
+@media (min-width: 992px) and (max-width: 1199px) {
+  .footer-container {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+/* Desktop */
+@media (min-width: 1200px) {
+  .footer-container {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
